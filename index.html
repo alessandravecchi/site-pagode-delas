@@ -180,11 +180,21 @@
       }
     }
   </style>
+
+  <!-- Mata qualquer Service Worker e limpa caches (para corrigir Vercel com SW antigo) -->
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistrations?.().then(rs => rs.forEach(r => r.unregister()));
+  }
+  if (window.caches?.keys) {
+    caches.keys().then(keys => Promise.all(keys.map(k => caches.delete(k))));
+  }
+  </script>
 </head>
 <body>
   <canvas id="bgfx" class="bg-canvas"></canvas>
 
-  <!-- PWA básico -->
+  <!-- PWA antigo DESATIVADO (não remover este comentário até tudo estabilizar)
   <script>
   (function(){
     const swCode=`self.addEventListener('install',e=>{e.waitUntil(caches.open('pagode-delas-v1').then(c=>c.addAll(['./','index.html'])))});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})`;
@@ -192,6 +202,7 @@
     if('serviceWorker'in navigator){navigator.serviceWorker.register(swURL).catch(()=>{})}
   })();
   </script>
+  -->
 
   <!-- Topbar -->
   <div class="topbar">
@@ -381,19 +392,18 @@
   window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') toggleSheet(false); });
 
   /* PLAYLIST */
-  const U=(p)=>encodeURI(p);
   const PLAYLIST=[
-  {title:"Atrasadinha",artist:"Felipe Araújo & Ferrugem",src:"assets/audios/felipe-araujo-ferrugem-atrasadinha.mp3"},
-  {title:"Sinto sua Falta / É Natural / Pra Você Acreditar / Pirata e Tesouro",artist:"Ferrugem",src:"assets/audios/ferrugem-medley-sinto-sua-falta-natural-acreditar-pirata-tesouro.mp3"},
-  {title:"Pé do Pecado",artist:"Menos é Mais & Simone Mendes",src:"assets/audios/menos-e-mais-simone-mendes-pe-do-pecado.mp3"},
-  {title:"Insegurança",artist:"Grupo Pixote",src:"assets/audios/grupo-pixote-inseguranca.mp3"},
-  {title:"Eu Mereço Ser Feliz (Ao Vivo)",artist:"Mumuzinho",src:"assets/audios/mumuzinho-eu-mereco-ser-feliz-ao-vivo.mp3"},
-  {title:"Fulminante",artist:"Mumuzinho",src:"assets/audios/mumuzinho-fulminante.mp3"},
-  {title:"Melhor Eu Ir",artist:"Péricles",src:"assets/audios/pericles-melhor-eu-ir.mp3"},
-  {title:"Vitamina C",artist:"Suel & Menos é Mais",src:"assets/audios/suel-menos-e-mais-vitamina-c.mp3"},
-  {title:"Cobertor de Orelha",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-cobertor-de-orelha.mp3"},
-  {title:"Lancinho",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-lancinho.mp3"}
-];
+    {title:"Atrasadinha",artist:"Felipe Araújo & Ferrugem",src:"assets/audios/felipe-araujo-ferrugem-atrasadinha.mp3"},
+    {title:"Sinto sua Falta / É Natural / Pra Você Acreditar / Pirata e Tesouro",artist:"Ferrugem",src:"assets/audios/ferrugem-medley-sinto-sua-falta-natural-acreditar-pirata-tesouro.mp3"},
+    {title:"Pé do Pecado",artist:"Menos é Mais & Simone Mendes",src:"assets/audios/menos-e-mais-simone-mendes-pe-do-pecado.mp3"},
+    {title:"Insegurança",artist:"Grupo Pixote",src:"assets/audios/grupo-pixote-inseguranca.mp3"},
+    {title:"Eu Mereço Ser Feliz (Ao Vivo)",artist:"Mumuzinho",src:"assets/audios/mumuzinho-eu-mereco-ser-feliz-ao-vivo.mp3"},
+    {title:"Fulminante",artist:"Mumuzinho",src:"assets/audios/mumuzinho-fulminante.mp3"},
+    {title:"Melhor Eu Ir",artist:"Péricles",src:"assets/audios/pericles-melhor-eu-ir.mp3"},
+    {title:"Vitamina C",artist:"Suel & Menos é Mais",src:"assets/audios/suel-menos-e-mais-vitamina-c.mp3"},
+    {title:"Cobertor de Orelha",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-cobertor-de-orelha.mp3"},
+    {title:"Lancinho",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-lancinho.mp3"}
+  ];
 
   const lb=document.getElementById('lightbox'); const lbImg=document.getElementById('lightboxImg');
   function toggleLightbox(v){lb.classList.toggle('open',!!v)}
@@ -636,6 +646,7 @@
   </script>
 </body>
 </html>
+
 
 
 
