@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <title>Pagode Delas ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â 16 anos | Marcela & Alana</title>
-  <meta name="description" content="Fotos do aniversÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡rio Pagode Delas ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â 16 anos de Marcela & Alana. OuÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§a e baixe a playlist da festa!"/>
+  <title>Pagode Delas �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, 16 anos | Marcela & Alana</title>
+  <meta name="description" content="Fotos do anivers�f�'�?�?T�f�?s�,¡rio Pagode Delas �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, 16 anos de Marcela & Alana. Ou�f�'�?�?T�f�?s�,§a e baixe a playlist da festa!"/>
   <meta name="theme-color" content="#0B0F10"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,7 +106,7 @@
       box-shadow: 0 0 0 3px rgba(46,216,195,.18), 0 10px 24px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.06);
     }
 
-    /* ===== Mural: cartÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âµes ===== */
+    /* ===== Mural: cart�f�'�?�?T�f�?s�,µes ===== */
     .note{
       position:relative;
       background:
@@ -170,7 +170,7 @@
     }
     #overlay.dragging{ cursor:grabbing; }
 
-    /* Toolbar mais acessÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­vel no mobile */
+    /* Toolbar mais acess�f�'�?�?T�f�?s�,­vel no mobile */
     @media (max-width: 720px){
       #stControls{
         position: sticky; bottom: 8px; z-index: 5;
@@ -184,7 +184,7 @@
 <body>
   <canvas id="bgfx" class="bg-canvas"></canvas>
 
-  <!-- PWA bÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡sico -->
+  <!-- PWA b�f�'�?�?T�f�?s�,¡sico -->
   <!-- PWA desativado para evitar cache na Vercel -->
 <!-- <script>
   (function(){
@@ -198,42 +198,42 @@
   <div class="topbar">
     <div class="brand">
       <div class="logo" aria-hidden="true"></div>
-      <strong>Pagode Delas ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ Marcela & Alana</strong>
+      <strong>Pagode Delas �f�'�,¢�f¢â�,�š�,¬�f�?s�,¢ Marcela & Alana</strong>
     </div>
     <nav class="nav">
-      <a href="#experiencias">ExperiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªncias</a>
+      <a href="#experiencias">Experi�f�'�?�?T�f�?s�,ªncias</a>
       <a href="#sticker">StickerCam</a>
       <a href="#mural">Mural</a>
-      <a href="#video">VÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­deo</a>
+      <a href="#video">V�f�'�?�?T�f�?s�,­deo</a>
       <a href="#galeria">Galeria</a>
       <a href="#playlist">Playlist</a>
       <a href="#viz">Visualizador</a>
     </nav>
-    <button id="openMenu" class="btn ghost menuBtn">ÃƒÆ’Ã‚Â¢Ãƒâ€¹Ã…â€œÃƒâ€šÃ‚Â° Menu</button>
+    <button id="openMenu" class="btn ghost menuBtn">�f�'�,¢�f�?��.�?o�f�?s�,° Menu</button>
   </div>
 
   <!-- Menu suspenso -->
   <div id="sheet" class="sheet" aria-hidden="true">
     <div class="wrap">
-      <a href="#top"      onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚ÂÃƒâ€šÃ‚Â  InÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­cio</a>
-      <a href="#sticker"  onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â­ StickerCam</a>
-      <a href="#mural"    onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â Mural de Recados</a>
-      <a href="#video"    onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¬ VÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­deo das Aniversariantes</a>
-      <a href="#galeria"  onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â¸ Galeria de Fotos</a>
-      <a href="#playlist" onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Âµ Playlist</a>
-      <a href="#viz"      onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã¢â‚¬â„¢Ãƒâ€¹Ã¢â‚¬Â  Visualizador</a>
-      <a href="#top"      onclick="toggleSheet(false)">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Voltar ao topo</a>
+      <a href="#top"      onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f�?s�,�f�?s�,  In�f�'�?�?T�f�?s�,­cio</a>
+      <a href="#sticker"  onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f�?��,½�f�?s�,­ StickerCam</a>
+      <a href="#mural"    onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�, Mural de Recados</a>
+      <a href="#video"    onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¬ V�f�'�?�?T�f�?s�,­deo das Aniversariantes</a>
+      <a href="#galeria"  onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�,¸ Galeria de Fotos</a>
+      <a href="#playlist" onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f�?��,½�f�?s�,µ Playlist</a>
+      <a href="#viz"      onclick="toggleSheet(false)">�f�'�,°�f�?��,¸�f�?�â�,��"��f�?�â�,�  Visualizador</a>
+      <a href="#top"      onclick="toggleSheet(false)">�f�'�,¢�f�?s�,¬�f¢â�?s¬�, �f�'�,¯�f�?s�,¸�f�?s�, Voltar ao topo</a>
     </div>
   </div>
 
   <header id="top">
     <div class="hero">
       <div>
-        <h1>16 anos ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â festa, fotos e playlist ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂÃƒâ€šÃ‚Â¥ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¶</h1>
-        <p class="sub">Entre no clima: veja as fotos oficiais do aniversÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡rio e baixe a playlist com os hits do pagode que embalaram a noite.</p>
+        <h1>16 anos �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, festa, fotos e playlist �f�'�,°�f�?��,¸�f¢â�?s¬�,�f�?s�,¥�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¶</h1>
+        <p class="sub">Entre no clima: veja as fotos oficiais do anivers�f�'�?�?T�f�?s�,¡rio e baixe a playlist com os hits do pagode que embalaram a noite.</p>
         <div class="cta">
-          <a class="btn" href="#playlist">ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“Ãƒâ€šÃ‚Â¶ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Ouvir & Baixar Playlist</a>
-          <a class="btn alt" href="#galeria">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â¸ Ver Galeria de Fotos</a>
+          <a class="btn" href="#playlist">�f�'�,¢�f¢â�?s¬â�,��"�f�?s�,¶�f�'�,¯�f�?s�,¸�f�?s�, Ouvir & Baixar Playlist</a>
+          <a class="btn alt" href="#galeria">�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�,¸ Ver Galeria de Fotos</a>
         </div>
       </div>
 
@@ -243,14 +243,14 @@
     </div>
   </header>
 
-  <!-- ExperiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªncias -->
+  <!-- Experi�f�'�?�?T�f�?s�,ªncias -->
   <section class="section" id="experiencias">
-    <h2>ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“Ãƒâ€šÃ‚Â¨ ExperiÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªncias Interativas</h2>
+    <h2>�f�'�,¢�f�?�â�,��"�f�?s�,¨ Experi�f�'�?�?T�f�?s�,ªncias Interativas</h2>
 
     <!-- StickerCam -->
     <div id="sticker" class="card" style="padding:18px;margin-bottom:18px">
-      <h3 style="margin:0 0 10px">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â­ StickerCam ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Tire sua foto com molduras</h3>
-      <p class="credit">Abra a cÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢mera, escolha uma moldura cartoon e salve/compartilhe sua foto.</p>
+      <h3 style="margin:0 0 10px">�f�'�,°�f�?��,¸�f�?��,½�f�?s�,­ StickerCam �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, Tire sua foto com molduras</h3>
+      <p class="credit">Abra a c�f�'�?�?T�f�?s�,¢mera, escolha uma moldura cartoon e salve/compartilhe sua foto.</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start">
         <div>
           <div class="camwrap">
@@ -258,18 +258,18 @@
             <canvas id="overlay"></canvas>
 
             <div class="toolbar" id="stControls">
-              <button class="button-sm primary" id="startCam">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â· Abrir</button>
-              <button class="button-sm" id="switchCam">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂÃƒÂ¢Ã¢â€šÂ¬Ã…Â¾ Trocar cÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢mera</button>
-              <button class="button-sm alt" id="snap">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€šÃ‚Â¾ Capturar</button>
+              <button class="button-sm primary" id="startCam">�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�,· Abrir</button>
+              <button class="button-sm" id="switchCam">�f�'�,°�f�?��,¸�f¢â�?s¬�,�f¢â�?s¬�.¾ Trocar c�f�'�?�?T�f�?s�,¢mera</button>
+              <button class="button-sm alt" id="snap">�f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f�?s�,¾ Capturar</button>
               <div class="group">
                 <label>Tam.</label><input id="scl" type="range" min="20" max="220" value="110"><span class="value" id="sclVal">110</span>
               </div>
               <div class="group">
-                <label>Rot.</label><input id="rot" type="range" min="-180" max="180" value="0"><span class="value" id="rotVal">0ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°</span>
+                <label>Rot.</label><input id="rot" type="range" min="-180" max="180" value="0"><span class="value" id="rotVal">0�f�'â�,�š�f�?s�,°</span>
               </div>
-              <button class="button-sm primary" id="flip">ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Flip</button>
-              <button class="button-sm" id="resetSt">ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Ãƒâ€šÃ‚Âº Reset</button>
-              <button class="button-sm" id="shareBtn" title="Compartilhar a ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âºltima foto" disabled>ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â¤ Compartilhar</button>
+              <button class="button-sm primary" id="flip">�f�'�,¢�f¢â�?s¬�, �f¢â�?s¬�,�f�'�,¯�f�?s�,¸�f�?s�, Flip</button>
+              <button class="button-sm" id="resetSt">�f�'�,¢�f¢â�?s¬�, �f�?s�,º Reset</button>
+              <button class="button-sm" id="shareBtn" title="Compartilhar a �f�'�?�?T�f�?s�,ºltima foto" disabled>�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�,¤ Compartilhar</button>
             </div>
           </div>
         </div>
@@ -277,7 +277,7 @@
         <div>
           <canvas id="frame" width="640" height="800" style="width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.08)"></canvas>
           <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
-            <!-- stickers (PNG com transparÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âªncia) -->
+            <!-- stickers (PNG com transpar�f�'�?�?T�f�?s�,ªncia) -->
             <img class="selSticker" src="assets/stickers/marcela.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Marcela"/>
             <img class="selSticker" src="assets/stickers/alana.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Alana"/>
             <img class="selSticker" src="assets/stickers/meninas.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Meninas"/>
@@ -289,28 +289,28 @@
       </div>
     </div>
 
-    <!-- VÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­deo com a mensagem -->
+    <!-- V�f�'�?�?T�f�?s�,­deo com a mensagem -->
     <div id="video" class="card" style="padding:18px;margin-bottom:18px">
-      <h3 style="margin:0 0 10px">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¬ Mensagem das Aniversariantes</h3>
-      <p class="credit">DÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âª o play para ver o recado especial de Marcela & Alana ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Âº</p>
+      <h3 style="margin:0 0 10px">�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¬ Mensagem das Aniversariantes</h3>
+      <p class="credit">D�f�'�?�?T�f�?s�,ª o play para ver o recado especial de Marcela & Alana �f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f¢â�?s¬�,º</p>
       <video controls playsinline preload="metadata" style="width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#000"
              poster="assets/video/poster.jpg">
         <source src="assets/clip.mp4" type="video/mp4"/>
         <source src="assets/video/mensagem.webm" type="video/webm"/>
-        Seu navegador nÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o suporta vÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­deo HTML5. <a href="assets/video/mensagem.mp4" download>Baixar vÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­deo</a>.
+        Seu navegador n�f�'�?�?T�f�?s�,£o suporta v�f�'�?�?T�f�?s�,­deo HTML5. <a href="assets/video/mensagem.mp4" download>Baixar v�f�'�?�?T�f�?s�,­deo</a>.
       </video>
     </div>
 
     <!-- MURAL DE RECADOS -->
     <div class="card" style="padding:18px;margin-bottom:18px">
-      <h3 style="margin:0 0 10px">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â Mural de Recados</h3>
+      <h3 style="margin:0 0 10px">�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�, Mural de Recados</h3>
       <p class="credit">Deixe uma mensagem para as aniversariantes. O mural usa armazenamento local do seu aparelho.</p>
       <form id="recadoForm" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start">
         <input id="nome" placeholder="Seu nome" class="card" style="padding:12px;border-radius:12px"/>
         <input id="contato" placeholder="@instagram ou telefone (opcional)" class="card" style="padding:12px;border-radius:12px"/>
         <textarea id="mensagem" placeholder="Escreva seu recado..." rows="3" class="card" style="padding:12px;border-radius:12px;grid-column:1/-1"></textarea>
-        <button class="btn" type="submit">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€¦Ã‚Â¡ Publicar</button>
-        <button class="btn alt" type="button" id="exportar">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¡ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Exportar JSON</button>
+        <button class="btn" type="submit">�f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f�?��,¡ Publicar</button>
+        <button class="btn alt" type="button" id="exportar">�f�'�,¢�f�?s�,¬�f¢â�?s¬�,¡�f�'�,¯�f�?s�,¸�f�?s�, Exportar JSON</button>
       </form>
       <div id="mural" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:12px"></div>
     </div>
@@ -318,8 +318,8 @@
 
   <!-- Galeria -->
   <section id="galeria" class="section">
-    <h2>ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œÃƒâ€šÃ‚Â¸ Galeria ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â Fotos do AniversÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¡rio</h2>
-    <p class="credit">Toque em uma foto para ampliar ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ Para baixar, abra e clique com o botÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o direito (ou toque e segure) ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ "Salvar imagem".</p>
+    <h2>�f�'�,°�f�?��,¸�f¢â�?s¬�.�?o�f�?s�,¸ Galeria �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, Fotos do Anivers�f�'�?�?T�f�?s�,¡rio</h2>
+    <p class="credit">Toque em uma foto para ampliar �f�'�,¢�f¢â�,�š�,¬�f�?s�,¢ Para baixar, abra e clique com o bot�f�'�?�?T�f�?s�,£o direito (ou toque e segure) �f�'�,¢�f¢â�?s¬�, �f¢â�?s¬â�?z¢ "Salvar imagem".</p>
     <div class="gallery">
       <div class="tile"><img src="https://picsum.photos/id/1011/900/1200" alt="Foto 1"></div>
       <div class="tile"><img src="https://picsum.photos/id/1015/900/1200" alt="Foto 2"></div>
@@ -334,41 +334,41 @@
 
   <!-- Playlist -->
   <section id="playlist" class="section">
-    <h2>ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Âµ Playlist da Festa ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â OuÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§a & Baixe</h2>
+    <h2>�f�'�,°�f�?��,¸�f�?��,½�f�?s�,µ Playlist da Festa �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, Ou�f�'�?�?T�f�?s�,§a & Baixe</h2>
     <p class="credit">Coloque os arquivos .mp3 em <code>assets/audios</code> com os nomes abaixo.</p>
     <div class="card" style="padding:16px 16px 22px">
       <audio id="player" preload="metadata"></audio>
       <div class="audio-wrap" id="tracks"></div>
       <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
-        <button id="prev" class="btn" style="padding:10px 14px">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒâ€šÃ‚Â®ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Anterior</button>
-        <button id="next" class="btn alt" style="padding:10px 14px">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒâ€šÃ‚Â­ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â PrÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â³xima</button>
-        <button id="shuffle" class="btn" style="padding:10px 14px">ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã‚ÂÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ Embaralhar</button>
+        <button id="prev" class="btn" style="padding:10px 14px">�f�'�,¢�f�?s�,�f�?s�,®�f�'�,¯�f�?s�,¸�f�?s�, Anterior</button>
+        <button id="next" class="btn alt" style="padding:10px 14px">�f�'�,¢�f�?s�,�f�?s�,­�f�'�,¯�f�?s�,¸�f�?s�, Pr�f�'�?�?T�f�?s�,³xima</button>
+        <button id="shuffle" class="btn" style="padding:10px 14px">�f�'�,°�f�?��,¸�f¢â�?s¬�,�f¢â�,�š�,¬ Embaralhar</button>
         <span id="now" class="credit" style="margin-left:auto">Pronto para tocar</span>
       </div>
     </div>
     <details style="margin-top:14px"><summary><strong>Como baixar tudo de uma vez</strong></summary>
-      <p>Se preferir disponibilizar um .ZIP com todas as mÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âºsicas, envie o arquivo para a raiz do site e adicione um link como: <a href="/playlist_pagode_delas.zip" download>Baixar pacote .zip</a>.</p>
+      <p>Se preferir disponibilizar um .ZIP com todas as m�f�'�?�?T�f�?s�,ºsicas, envie o arquivo para a raiz do site e adicione um link como: <a href="/playlist_pagode_delas.zip" download>Baixar pacote .zip</a>.</p>
     </details>
   </section>
 
   <!-- Visualizador -->
   <section class="section">
-    <h2>ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã¢â‚¬â„¢Ãƒâ€¹Ã¢â‚¬Â  Visualizador de ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âudio</h2>
-    <p class="credit">As barras danÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§am conforme a mÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âºsica toca.</p>
+    <h2>�f�'�,°�f�?��,¸�f�?�â�,��"��f�?�â�,�  Visualizador de �f�'�?�?T�f�?s�,udio</h2>
+    <p class="credit">As barras dan�f�'�?�?T�f�?s�,§am conforme a m�f�'�?�?T�f�?s�,ºsica toca.</p>
     <canvas id="viz" height="120" style="width:100%"></canvas>
   </section>
 
   <footer class="section" style="display:flex;align-items:center;justify-content:space-between;gap:14px">
     <div>
-      <strong>Pagode Delas</strong> ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· Marcela & Alana ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· 16 anos
-      <div class="credit">Feito com carinho em cartoon ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â· Compartilhe suas fotos com a hashtag <strong>#PagodeDelas16</strong></div>
+      <strong>Pagode Delas</strong> �f�'â�,�š�f�?s�,· Marcela & Alana �f�'â�,�š�f�?s�,· 16 anos
+      <div class="credit">Feito com carinho em cartoon �f�'â�,�š�f�?s�,· Compartilhe suas fotos com a hashtag <strong>#PagodeDelas16</strong></div>
     </div>
-    <a class="btn alt" href="#top">ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Voltar ao topo</a>
+    <a class="btn alt" href="#top">�f�'�,¢�f�?s�,¬�f¢â�?s¬�, �f�'�,¯�f�?s�,¸�f�?s�, Voltar ao topo</a>
   </footer>
 
   <!-- Lightbox -->
-  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="visualizaÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o da foto">
-    <button class="close" aria-label="Fechar" onclick="toggleLightbox(false)">ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ Fechar</button>
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="visualiza�f�'�?�?T�f�?s�,§�f�'�?�?T�f�?s�,£o da foto">
+    <button class="close" aria-label="Fechar" onclick="toggleLightbox(false)">�f�'�,¢�f�?�â�,��"�f¢â�?s¬�,¢ Fechar</button>
     <img id="lightboxImg" alt="Foto ampliada"/>
   </div>
 
@@ -382,14 +382,14 @@
   window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') toggleSheet(false); });
 
   /* PLAYLIST */  const PLAYLIST=[
-  {title:"Atrasadinha",artist:"Felipe AraÃƒÂºjo & Ferrugem",src:"assets/audios/felipe-araujo-ferrugem-atrasadinha.mp3"},
-  {title:"Sinto sua Falta / Ãƒâ€° Natural / Pra VocÃƒÂª Acreditar / Pirata e Tesouro",artist:"Ferrugem",src:"assets/audios/ferrugem-medley-sinto-sua-falta-natural-acreditar-pirata-tesouro.mp3"},
-  {title:"PÃƒÂ© do Pecado",artist:"Menos ÃƒÂ© Mais & Simone Mendes",src:"assets/audios/menos-e-mais-simone-mendes-pe-do-pecado.mp3"},
-  {title:"InseguranÃƒÂ§a",artist:"Grupo Pixote",src:"assets/audios/grupo-pixote-inseguranca.mp3"},
-  {title:"Eu MereÃƒÂ§o Ser Feliz (Ao Vivo)",artist:"Mumuzinho",src:"assets/audios/mumuzinho-eu-mereco-ser-feliz-ao-vivo.mp3"},
+  {title:"Atrasadinha",artist:"Felipe Ara�fºjo & Ferrugem",src:"assets/audios/felipe-araujo-ferrugem-atrasadinha.mp3"},
+  {title:"Sinto sua Falta / �f�?� Natural / Pra Voc�fª Acreditar / Pirata e Tesouro",artist:"Ferrugem",src:"assets/audios/ferrugem-medley-sinto-sua-falta-natural-acreditar-pirata-tesouro.mp3"},
+  {title:"P�f© do Pecado",artist:"Menos �f© Mais & Simone Mendes",src:"assets/audios/menos-e-mais-simone-mendes-pe-do-pecado.mp3"},
+  {title:"Inseguran�f§a",artist:"Grupo Pixote",src:"assets/audios/grupo-pixote-inseguranca.mp3"},
+  {title:"Eu Mere�f§o Ser Feliz (Ao Vivo)",artist:"Mumuzinho",src:"assets/audios/mumuzinho-eu-mereco-ser-feliz-ao-vivo.mp3"},
   {title:"Fulminante",artist:"Mumuzinho",src:"assets/audios/mumuzinho-fulminante.mp3"},
-  {title:"Melhor Eu Ir",artist:"PÃƒÂ©ricles",src:"assets/audios/pericles-melhor-eu-ir.mp3"},
-  {title:"Vitamina C",artist:"Suel & Menos ÃƒÂ© Mais",src:"assets/audios/suel-menos-e-mais-vitamina-c.mp3"},
+  {title:"Melhor Eu Ir",artist:"P�f©ricles",src:"assets/audios/pericles-melhor-eu-ir.mp3"},
+  {title:"Vitamina C",artist:"Suel & Menos �f© Mais",src:"assets/audios/suel-menos-e-mais-vitamina-c.mp3"},
   {title:"Cobertor de Orelha",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-cobertor-de-orelha.mp3"},
   {title:"Lancinho",artist:"Turma do Pagode",src:"assets/audios/turma-do-pagode-lancinho.mp3"}
 ];
@@ -404,15 +404,15 @@
   player.addEventListener('error',()=>{const file=decodeURI(player.src||'').split('/').pop()||'(arquivo)'; now.textContent='Erro ao carregar: '+file;});
   function fmtTime(s){if(isNaN(s))return'0:00';const m=Math.floor(s/60),r=Math.floor(s%60).toString().padStart(2,'0');return`${m}:${r}`}
   function render(){wrap.innerHTML='';bars=[];PLAYLIST.forEach((t,i)=>{const row=document.createElement('div');row.className='track';
-    const btn=document.createElement('button');btn.className='play';btn.textContent=(i===current&&!player.paused)?'ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚ÂÃƒâ€šÃ‚Â¸':'ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“Ãƒâ€šÃ‚Â¶';
+    const btn=document.createElement('button');btn.className='play';btn.textContent=(i===current&&!player.paused)?'�f�'�,¢�f�?s�,�f�?s�,¸':'�f�'�,¢�f¢â�?s¬â�,��"�f�?s�,¶';
     btn.onclick=()=>{(i===current)?(player.paused?player.play().catch(()=>{}):player.pause()):load(i,true)};
     const info=document.createElement('div');info.innerHTML=`<strong>${t.title}</strong><div class="credit">${t.artist}</div>`;
     const bar=document.createElement('div');bar.className='bar';const fill=document.createElement('div');fill.className='fill';bar.appendChild(fill);
     const time=document.createElement('div');time.className='time';time.textContent='0:00 / 0:00';
-    const dl=document.createElement('a');dl.className='btn alt';dl.style.padding='8px 12px';dl.textContent='ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¡ÃƒÆ’Ã‚Â¯Ãƒâ€šÃ‚Â¸Ãƒâ€šÃ‚Â Baixar';dl.href=t.src;dl.download='';
+    const dl=document.createElement('a');dl.className='btn alt';dl.style.padding='8px 12px';dl.textContent='�f�'�,¢�f�?s�,¬�f¢â�?s¬�,¡�f�'�,¯�f�?s�,¸�f�?s�, Baixar';dl.href=t.src;dl.download='';
     row.append(btn,info,time,dl);row.appendChild(bar);row.style.gridTemplateColumns='auto 1fr auto auto';wrap.appendChild(row);bars.push({time,fill});
     bar.addEventListener('click',(e)=>{const rect=bar.getBoundingClientRect();const pct=(e.clientX-rect.left)/rect.width;player.currentTime=pct*(player.duration||0);});});}
-  function load(i,autostart=false){current=i;player.src=PLAYLIST[i].src;player.load();now.textContent=`Tocando: ${PLAYLIST[i].title} ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ${PLAYLIST[i].artist}`;render();if(autostart)player.play().catch(()=>{});}
+  function load(i,autostart=false){current=i;player.src=PLAYLIST[i].src;player.load();now.textContent=`Tocando: ${PLAYLIST[i].title} �f�'�,¢�f¢â�,�š�,¬�f¢â�?s¬�, ${PLAYLIST[i].artist}`;render();if(autostart)player.play().catch(()=>{});}
   player.addEventListener('play',render);player.addEventListener('pause',render);
   player.addEventListener('timeupdate',()=>{const b=bars[current];if(!b)return;const d=player.duration||0;b.time.textContent=`${fmtTime(player.currentTime)} / ${fmtTime(d)}`;b.fill.style.width=`${d?(player.currentTime/d*100):0}%`;});
   player.addEventListener('ended',()=>load((current+1)%PLAYLIST.length,true));
@@ -421,7 +421,7 @@
   document.getElementById('shuffle').onclick=()=>{for(let i=PLAYLIST.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[PLAYLIST[i],PLAYLIST[j]]=[PLAYLIST[j],PLAYLIST[i]];}load(0,true);};
   render();load(0,false);
 
-  /* ===== StickerCam com troca de cÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢mera e compartilhamento ===== */
+  /* ===== StickerCam com troca de c�f�'�?�?T�f�?s�,¢mera e compartilhamento ===== */
   const startBtn = document.getElementById('startCam');
   const switchBtn= document.getElementById('switchCam');
   const snapBtn  = document.getElementById('snap');
@@ -442,7 +442,7 @@
   let sticker = null;
   const st = { x:0.5, y:0.75, size:0.35, angle:0, flip:1, dragging:false, dx:0, dy:0, lastDist:0, touching:false };
 
-  let currentFacing = 'environment'; // 'user' ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â 'environment'
+  let currentFacing = 'environment'; // 'user' �f�'�,¢�f¢â�?s¬�, �f¢â�?s¬�, 'environment'
   let stream = null;
   let lastCaptureBlob = null;
 
@@ -471,7 +471,7 @@ async function openCam(facing = currentFacing){
       await cam.play().catch(()=>{});
       setTimeout(resizeOverlay, 200);
     }catch(e){
-      alert('NÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o foi possÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­vel abrir a cÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢mera. DÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âª permissÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o no navegador.');
+      alert('N�f�'�?�?T�f�?s�,£o foi poss�f�'�?�?T�f�?s�,­vel abrir a c�f�'�?�?T�f�?s�,¢mera. D�f�'�?�?T�f�?s�,ª permiss�f�'�?�?T�f�?s�,£o no navegador.');
       console.error(e);
     }
   }
@@ -482,7 +482,7 @@ async function openCam(facing = currentFacing){
     img.addEventListener('click',()=>{ sticker = new Image(); sticker.onload = drawOverlay; sticker.src = img.src; st.size=0.35; st.angle=0; st.flip=1; });
   });
 
-  function updateVals(){ sclVal.textContent = Math.round(+scl.value); rotVal.textContent = `${rot.value}ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°`; }
+  function updateVals(){ sclVal.textContent = Math.round(+scl.value); rotVal.textContent = `${rot.value}�f�'â�,�š�f�?s�,°`; }
   scl.addEventListener('input',()=>{ st.size = scl.value/260 + 0.1; updateVals(); drawOverlay(); });
   rot.addEventListener('input',()=>{ st.angle = (+rot.value) * Math.PI/180; updateVals(); drawOverlay(); });
   flipBtn.addEventListener('click',()=>{ st.flip*=-1; drawOverlay(); });
@@ -508,7 +508,7 @@ async function openCam(facing = currentFacing){
     st.dragging=false; overlay.classList.remove('dragging');
   });
 
-  // PINÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¡A (zoom + reposiciona)
+  // PIN�f�'�?�?T�f¢â�?s¬�,¡A (zoom + reposiciona)
   overlay.addEventListener('touchstart', (e)=>{
     if(e.touches.length===2){
       st.touching=true;
@@ -560,7 +560,7 @@ async function openCam(facing = currentFacing){
     frameCv.width  = cam.videoWidth;
     frameCv.height = cam.videoHeight;
 
-    if (currentFacing === 'user') { // desespelha na saÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â­da
+    if (currentFacing === 'user') { // desespelha na sa�f�'�?�?T�f�?s�,­da
       fctx.save(); fctx.translate(frameCv.width, 0); fctx.scale(-1, 1);
       fctx.drawImage(cam,0,0,frameCv.width,frameCv.height);
       fctx.restore();
@@ -591,12 +591,12 @@ async function openCam(facing = currentFacing){
     const file = new File([lastCaptureBlob], 'PagodeDelas_Sticker.png', { type:'image/png' });
 
     if (navigator.canShare && navigator.canShare({ files:[file] })) {
-      try{ await navigator.share({ title:'Pagode Delas ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¶', text:'Minha foto com sticker!', files:[file] }); }catch(e){}
+      try{ await navigator.share({ title:'Pagode Delas �f�'�,°�f�?��,¸�f�?��,½�f�?s�,¶', text:'Minha foto com sticker!', files:[file] }); }catch(e){}
     } else {
       const url = URL.createObjectURL(lastCaptureBlob);
       window.open(url, '_blank');
       setTimeout(()=> URL.revokeObjectURL(url), 30000);
-      alert('Seu navegador nÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£o suporta compartilhamento direto. Abrimos a imagem para vocÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Âª postar.');
+      alert('Seu navegador n�f�'�?�?T�f�?s�,£o suporta compartilhamento direto. Abrimos a imagem para voc�f�'�?�?T�f�?s�,ª postar.');
     }
   });
 
@@ -605,8 +605,8 @@ async function openCam(facing = currentFacing){
   function getRecados(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}}
   function setRecados(v){localStorage.setItem(key,JSON.stringify(v))}
   function shortDate(ts){const d=new Date(ts);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
-  function burstAt(x,y){const fx=document.createElement('div');fx.className='fx';document.body.appendChild(fx);const E=['ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€¦Ã‚Â¡','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Âµ','ÃƒÆ’Ã‚Â¢Ãƒâ€¦Ã¢â‚¬Å“Ãƒâ€šÃ‚Â¨','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â°','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¥Ãƒâ€šÃ‚Â','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¶','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â§Ãƒâ€šÃ‚Â¡'];for(let i=0;i<16;i++){const el=document.createElement('i');el.textContent=E[Math.floor(Math.random()*E.length)];el.style.left=x+'px';el.style.top=y+'px';const sp=90;el.style.setProperty('--dx',(Math.random()*sp-sp/2)+'px');el.style.setProperty('--dy',(-80-Math.random()*80)+'px');el.style.fontSize=(16+Math.random()*12)+'px';fx.appendChild(el);setTimeout(()=>el.remove(),900)}setTimeout(()=>fx.remove(),950)}
-  function renderMural(){const list=getRecados();if(!mural)return;mural.innerHTML='';list.forEach((r,idx)=>{const tilt=(Math.random()*5-2.5).toFixed(2);const badges=['ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€šÃ‚Â¥Ãƒâ€šÃ‚Â','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¤','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â¶','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€šÃ‚Â¿','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸Ãƒâ€¦Ã‚Â½Ãƒâ€šÃ‚Â§','ÃƒÆ’Ã‚Â°Ãƒâ€¦Ã‚Â¸ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢Ãƒâ€¦Ã‚Â¡','ÃƒÆ’Ã‚Â¢Ãƒâ€šÃ‚Â­Ãƒâ€šÃ‚Â'];const badge=badges[idx%badges.length];const c=document.createElement('div');c.className='note';c.style.setProperty('--tilt',`${tilt}deg`);c.innerHTML=`<div class="head"><div class="badge">${badge}</div><div><div class="name">${(r.nome||'AnÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â´nimo')}</div><div class="meta">${r.contato? r.contato+' ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ ':''}${shortDate(r.ts||Date.now())}</div></div></div><div>${r.msg}</div>`;mural.appendChild(c);});}
+  function burstAt(x,y){const fx=document.createElement('div');fx.className='fx';document.body.appendChild(fx);const E=['�f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f�?��,¡','�f�'�,°�f�?��,¸�f�?��,½�f�?s�,µ','�f�'�,¢�f�?�â�,��"�f�?s�,¨','�f�'�,°�f�?��,¸�f�?��,½�f¢â�?s¬�,°','�f�'�,°�f�?��,¸�f�?s�,¥�f�?s�,','�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¶','�f�'�,°�f�?��,¸�f�?s�,§�f�?s�,¡'];for(let i=0;i<16;i++){const el=document.createElement('i');el.textContent=E[Math.floor(Math.random()*E.length)];el.style.left=x+'px';el.style.top=y+'px';const sp=90;el.style.setProperty('--dx',(Math.random()*sp-sp/2)+'px');el.style.setProperty('--dy',(-80-Math.random()*80)+'px');el.style.fontSize=(16+Math.random()*12)+'px';fx.appendChild(el);setTimeout(()=>el.remove(),900)}setTimeout(()=>fx.remove(),950)}
+  function renderMural(){const list=getRecados();if(!mural)return;mural.innerHTML='';list.forEach((r,idx)=>{const tilt=(Math.random()*5-2.5).toFixed(2);const badges=['�f�'�,°�f�?��,¸�f�?s�,¥�f�?s�,','�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¤','�f�'�,°�f�?��,¸�f�?��,½�f�?s�,¶','�f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f�?s�,¿','�f�'�,°�f�?��,¸�f�?��,½�f�?s�,§','�f�'�,°�f�?��,¸�f¢â�?s¬â�?z¢�f�?��,¡','�f�'�,¢�f�?s�,­�f�?s�,'];const badge=badges[idx%badges.length];const c=document.createElement('div');c.className='note';c.style.setProperty('--tilt',`${tilt}deg`);c.innerHTML=`<div class="head"><div class="badge">${badge}</div><div><div class="name">${(r.nome||'An�f�'�?�?T�f�?s�,´nimo')}</div><div class="meta">${r.contato? r.contato+' �f�'�,¢�f¢â�,�š�,¬�f�?s�,¢ ':''}${shortDate(r.ts||Date.now())}</div></div></div><div>${r.msg}</div>`;mural.appendChild(c);});}
   form?.addEventListener('submit',e=>{e.preventDefault();const rec={nome:nome.value.trim(),contato:contato.value.trim(),msg:mensagem.value.trim(),ts:Date.now()};if(!rec.msg){mensagem.focus();return}const arr=getRecados();arr.unshift(rec);setRecados(arr);form.reset();renderMural();const btn=e.submitter||document.querySelector('#recadoForm button[type=submit]');if(btn){const r=btn.getBoundingClientRect();burstAt(r.left+r.width/2,r.top+window.scrollY)}})
   document.getElementById('exportar')?.addEventListener('click',()=>{const blob=new Blob([JSON.stringify(getRecados(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='mural_pagode_delas.json';a.click();});renderMural();
 
