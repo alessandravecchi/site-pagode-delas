@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+  <title>Pagode Delas — 16 anos | Marcela & Alana</title>
+  <meta name="description" content="Fotos do aniversário Pagode Delas — 16 anos de Marcela & Alana. Ouça e baixe a playlist da festa!"/>
+  <meta name="theme-color" content="#0B0F10"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --teal:#36B5A7; --teal-2:#2aa99b; --orange:#F6A623; --gold:#F4C95D;
+      --ink:#0E1E1C; --bg:#0B0F10; --card:#0f1618; --muted:#cfe9e5;
+      --shadow:0 20px 60px rgba(0,0,0,.35); --radius:18px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:var(--bg);color:#eaf5f3;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+    a{color:inherit;text-decoration:none}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:999px;background:linear-gradient(135deg,var(--teal),#2ed8c3);color:#062b26;font-weight:800;border:0;cursor:pointer;box-shadow:var(--shadow)}
+    .btn.alt{background:linear-gradient(135deg,var(--orange),var(--gold));color:#3a2500}
+    .btn.ghost{background:#ffffff12;border:1px solid #ffffff2a;color:#eaf5f3}
+    header{
+      position:relative;overflow:hidden;background:
+        radial-gradient(1200px 520px at 50% 100%,rgba(54,181,167,.25),transparent 60%),
+        radial-gradient(1100px 520px at 10% 0%,rgba(246,166,35,.18),transparent 60%),
+        radial-gradient(1200px 520px at 90% 0%,rgba(244,201,93,.18),transparent 60%),
+        linear-gradient(180deg,#091113,#0B0F10);
+      border-bottom:1px solid rgba(255,255,255,.06);
+    }
+    /* Topbar + Menu */
+    .topbar{max-width:1100px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:40px;height:40px;border-radius:10px;overflow:hidden;position:relative}
+    .logo::before{content:"";position:absolute;inset:0;background:url("assets/logoMA.png") center/contain no-repeat;filter:drop-shadow(0 6px 18px rgba(46,216,195,.35))}
+    .nav{display:flex;gap:10px}
+    .nav a{padding:10px 12px;border-radius:10px}
+    .nav a:hover{background:#ffffff12}
+    .menuBtn{display:none}
+    @media (max-width: 860px){
+      .nav{display:none}
+      .menuBtn{display:inline-flex}
+    }
+
+    /* Sheet suspenso */
+    .sheet{position:fixed;inset:auto 0 0 0;background:#0e1518cc;backdrop-filter:blur(8px);
+      border-top:1px solid #ffffff24;transform:translateY(110%);transition:transform .28s ease;z-index:60}
+    .sheet.open{transform:translateY(0)}
+    .sheet .wrap{max-width:1100px;margin:0 auto;padding:14px 22px 22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .sheet a{display:flex;gap:10px;align-items:center;padding:14px;border-radius:12px;background:#0f1719;border:1px solid #ffffff1a}
+    .sheet a:hover{background:#111c1f}
+    @media (max-width:860px){ .sheet .wrap{grid-template-columns:1fr 1fr} }
+    @media (max-width:520px){ .sheet .wrap{grid-template-columns:1fr} }
+
+    /* Hero */
+    .hero{max-width:1100px;margin:0 auto;padding:20px 22px 64px;display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    h1{font-family:"Baloo 2",system-ui;margin:6px 0 12px;font-size:clamp(28px,4vw,58px);line-height:1.02;letter-spacing:.3px}
+    .sub{opacity:.9;font-size:clamp(14px,1.4vw,18px)}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .section{max-width:1100px;margin:0 auto;padding:54px 22px}
+    .section h2{font-family:"Baloo 2";font-size:clamp(22px,3vw,34px);margin:0 0 12px}
+
+    /* Galeria */
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    @media(min-width:720px){.gallery{grid-template-columns:repeat(3,1fr)}}
+    @media(min-width:1000px){.gallery{grid-template-columns:repeat(4,1fr)}}
+    .tile{position:relative;overflow:hidden;border-radius:14px;background:#0b1214;border:1px solid rgba(255,255,255,.06);cursor:pointer}
+    .tile img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s ease}
+    .tile:hover img{transform:scale(1.05)}
+
+    /* Player */
+    .audio-wrap{display:grid;grid-template-columns:1fr;gap:12px}
+    .track{display:grid;grid-template-columns:auto 1fr auto auto;gap:12px;align-items:center;padding:12px;border-radius:14px;border:1px solid rgba(255,255,255,.06);background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.02))}
+    .play{width:42px;height:42px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--teal),#2ed8c3);color:#07332d;font-weight:900;cursor:pointer}
+    .bar{height:8px;background:#0f1618;border-radius:6px;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.06)}
+    .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(135deg,var(--orange),var(--gold))}
+    .time{font-variant-numeric:tabular-nums;opacity:.8}
+
+    footer{border-top:1px solid rgba(255,255,255,.06);background:#0a1012}
+    .credit{opacity:.85}
+    .lightbox{position:fixed;inset:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:50}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(96vw,1200px);max-height:86vh;border-radius:16px;box-shadow:var(--shadow)}
+    .close{position:absolute;top:14px;right:14px;background:#0008;border:1px solid #fff3;color:#fff;border-radius:10px;padding:10px 12px;cursor:pointer}
+
+    .bg-canvas{position:fixed;inset:0;z-index:-1;pointer-events:none;filter:saturate(1.05) contrast(1.05)}
+
+    /* Visualizador */
+    #viz{border-radius:14px;border:1px solid rgba(255,255,255,.08);box-shadow:0 14px 40px rgba(0,0,0,.35) inset;background:#0f1618}
+
+    /* ===== Mural: inputs ===== */
+    #recadoForm input,#recadoForm textarea{
+      color:#f7fff9;caret-color:var(--gold);
+      background:
+        radial-gradient(120px 60px at 25% 30%, rgba(246,166,35,.10), transparent 60%),
+        radial-gradient(140px 70px at 80% 60%, rgba(54,181,167,.10), transparent 60%),
+        #0e1517;
+      border:1.6px solid rgba(255,255,255,.10);outline:0;transition:.25s ease;
+      box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+    }
+    #recadoForm input::placeholder,#recadoForm textarea::placeholder{ color:#b8d9d3; opacity:.55 }
+    #recadoForm input:focus,#recadoForm textarea:focus{
+      border-color: rgba(46,216,195,.75);
+      box-shadow: 0 0 0 3px rgba(46,216,195,.18), 0 10px 24px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.06);
+    }
+
+    /* ===== Mural: cartões ===== */
+    .note{
+      position:relative;
+      background:
+        radial-gradient(120px 60px at 25% 20%, rgba(46,216,195,.12), transparent 60%),
+        radial-gradient(130px 70px at 85% 70%, rgba(246,166,35,.12), transparent 60%),
+        #0f1719;
+      border:2px solid rgba(255,255,255,.08);
+      border-radius:18px;
+      padding:14px 14px 16px;
+      box-shadow:0 18px 40px rgba(0,0,0,.35), 0 3px 0 rgba(255,255,255,.04) inset;
+      animation:note-pop .4s cubic-bezier(.2,1.6,.2,1);
+      transform: rotate(var(--tilt, 0deg));
+    }
+    .note:hover{ transform: rotate(var(--tilt, 0deg)) translateY(-2px) scale(1.02); }
+    .note::before{
+      content:""; position:absolute; left:18px; top:-10px;
+      width:62px; height:18px; border-radius:6px;
+      background: repeating-linear-gradient(90deg,#ffd36b 0 10px,#f6a623 10px 20px);
+      box-shadow:0 6px 10px rgba(0,0,0,.25); transform: rotate(-4deg); opacity:.9;
+    }
+    .note .head{ display:flex; align-items:center; gap:8px; margin-bottom:6px; }
+    .note .badge{
+      display:inline-grid; place-items:center; width:26px; height:26px; border-radius:50%;
+      background: radial-gradient(circle at 30% 30%, #fff8, #fff2);
+      color:#0b0f10; font-weight:900; border:2px solid #fff3; box-shadow:0 6px 16px rgba(0,0,0,.25);
+      background-image: conic-gradient(from 0deg, #2ed8c3, #F6A623, #F4C95D, #2ed8c3);
+    }
+    .note .name{ font-weight:800 }
+    .note .meta{ font-size:12px; opacity:.7 }
+    @keyframes note-pop{
+      from{ transform:translateY(8px) scale(.96) rotate(var(--tilt,0deg)); opacity:0 }
+      to{   transform:translateY(0)  scale(1)    rotate(var(--tilt,0deg)); opacity:1 }
+    }
+    .fx{ position:fixed; left:0; top:0; pointer-events:none; z-index:60 }
+    .fx i{ position:absolute; font-style:normal; filter:drop-shadow(0 6px 8px rgba(0,0,0,.4)); animation:float 900ms ease-out forwards }
+    @keyframes float{ 0%{ transform:translate(-50%,-50%) scale(.6); opacity:0 } 15%{ opacity:1 } 100%{ transform:translate(var(--dx,0px), calc(-60px + var(--dy,-80px))) rotate(15deg); opacity:0 } }
+
+    /* ===== StickerCam: toolbar e CAMADAS ===== */
+    #stControls{
+      display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:10px;
+      --bg:#0f1719; --bd:#ffffff24;
+    }
+    .button-sm{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:10px 12px; border-radius:12px; border:1px solid var(--bd);
+      background:linear-gradient(180deg,#192327,#141b1e); color:#eaf5f3; font-weight:700; cursor:pointer;
+      box-shadow:inset 0 0 0 1px #ffffff0f, 0 6px 20px rgba(0,0,0,.25);
+    }
+    .button-sm:hover{ filter:brightness(1.05) }
+    .button-sm.primary{ background:linear-gradient(135deg,var(--teal),#2ed8c3); color:#07332d; border-color:#2ed8c366 }
+    .button-sm.alt{ background:linear-gradient(135deg,var(--orange),var(--gold)); color:#3a2500; border-color:#f4c95d66 }
+    #stControls .group{display:flex;align-items:center;gap:6px;padding:6px 8px;border:1px solid var(--bd);border-radius:12px;background:var(--bg)}
+    #stControls label{opacity:.9}
+    #stControls input[type=range]{accent-color:#2ed8c3}
+
+    .camwrap{ position:relative; }
+    #cam{ display:block; width:100%; height:auto; border-radius:12px; z-index:1; }
+    #overlay{
+      position:absolute; inset:0; border-radius:12px; z-index:2;
+      touch-action:none; cursor:grab;
+    }
+    #overlay.dragging{ cursor:grabbing; }
+
+    /* Toolbar mais acessível no mobile */
+    @media (max-width: 720px){
+      #stControls{
+        position: sticky; bottom: 8px; z-index: 5;
+        background:#0f1618e6; backdrop-filter: blur(6px);
+        border:1px solid rgba(255,255,255,.06);
+        border-radius:12px; padding:8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="bgfx" class="bg-canvas"></canvas>
+
+  <!-- PWA básico -->
+  <script>
+  (function(){
+    const swCode=`self.addEventListener('install',e=>{e.waitUntil(caches.open('pagode-delas-v1').then(c=>c.addAll(['./','index.html'])))});self.addEventListener('fetch',e=>{e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))})`;
+    const blob=new Blob([swCode],{type:'text/javascript'});const swURL=URL.createObjectURL(blob);
+    if('serviceWorker'in navigator){navigator.serviceWorker.register(swURL).catch(()=>{})}
+  })();
+  </script>
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <strong>Pagode Delas • Marcela & Alana</strong>
+    </div>
+    <nav class="nav">
+      <a href="#experiencias">Experiências</a>
+      <a href="#sticker">StickerCam</a>
+      <a href="#mural">Mural</a>
+      <a href="#video">Vídeo</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#playlist">Playlist</a>
+      <a href="#viz">Visualizador</a>
+    </nav>
+    <button id="openMenu" class="btn ghost menuBtn">☰ Menu</button>
+  </div>
+
+  <!-- Menu suspenso -->
+  <div id="sheet" class="sheet" aria-hidden="true">
+    <div class="wrap">
+      <a href="#top"      onclick="toggleSheet(false)">🏠 Início</a>
+      <a href="#sticker"  onclick="toggleSheet(false)">🎭 StickerCam</a>
+      <a href="#mural"    onclick="toggleSheet(false)">📝 Mural de Recados</a>
+      <a href="#video"    onclick="toggleSheet(false)">🎬 Vídeo das Aniversariantes</a>
+      <a href="#galeria"  onclick="toggleSheet(false)">📸 Galeria de Fotos</a>
+      <a href="#playlist" onclick="toggleSheet(false)">🎵 Playlist</a>
+      <a href="#viz"      onclick="toggleSheet(false)">🌈 Visualizador</a>
+      <a href="#top"      onclick="toggleSheet(false)">⬆️ Voltar ao topo</a>
+    </div>
+  </div>
+
+  <header id="top">
+    <div class="hero">
+      <div>
+        <h1>16 anos — festa, fotos e playlist 🔥🎶</h1>
+        <p class="sub">Entre no clima: veja as fotos oficiais do aniversário e baixe a playlist com os hits do pagode que embalaram a noite.</p>
+        <div class="cta">
+          <a class="btn" href="#playlist">▶️ Ouvir & Baixar Playlist</a>
+          <a class="btn alt" href="#galeria">📸 Ver Galeria de Fotos</a>
+        </div>
+      </div>
+
+      <div class="card" style="position:relative;padding:18px;">
+        <img alt="Cartoon Marcela & Alana" style="width:100%;border-radius:14px;border:1px solid rgba(255,255,255,.08)" src="assets/hero.png">
+      </div>
+    </div>
+  </header>
+
+  <!-- Experiências -->
+  <section class="section" id="experiencias">
+    <h2>✨ Experiências Interativas</h2>
+
+    <!-- StickerCam -->
+    <div id="sticker" class="card" style="padding:18px;margin-bottom:18px">
+      <h3 style="margin:0 0 10px">🎭 StickerCam — Tire sua foto com molduras</h3>
+      <p class="credit">Abra a câmera, escolha uma moldura cartoon e salve/compartilhe sua foto.</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start">
+        <div>
+          <div class="camwrap">
+            <video id="cam" autoplay playsinline muted></video>
+            <canvas id="overlay"></canvas>
+
+            <div class="toolbar" id="stControls">
+              <button class="button-sm primary" id="startCam">📷 Abrir</button>
+              <button class="button-sm" id="switchCam">🔄 Trocar câmera</button>
+              <button class="button-sm alt" id="snap">💾 Capturar</button>
+              <div class="group">
+                <label>Tam.</label><input id="scl" type="range" min="20" max="220" value="110"><span class="value" id="sclVal">110</span>
+              </div>
+              <div class="group">
+                <label>Rot.</label><input id="rot" type="range" min="-180" max="180" value="0"><span class="value" id="rotVal">0°</span>
+              </div>
+              <button class="button-sm primary" id="flip">↔️ Flip</button>
+              <button class="button-sm" id="resetSt">↺ Reset</button>
+              <button class="button-sm" id="shareBtn" title="Compartilhar a última foto" disabled>📤 Compartilhar</button>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <canvas id="frame" width="640" height="800" style="width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.08)"></canvas>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px">
+            <!-- stickers (PNG com transparência) -->
+            <img class="selSticker" src="assets/stickers/marcela.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Marcela"/>
+            <img class="selSticker" src="assets/stickers/alana.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Alana"/>
+            <img class="selSticker" src="assets/stickers/meninas.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Meninas"/>
+            <img class="selSticker" src="assets/stickers/logo.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Logo"/>
+            <img class="selSticker" src="assets/stickers/drink.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Drink"/>
+            <img class="selSticker" src="assets/stickers/eufui.png" width="72" style="border-radius:8px;border:1px solid #ffffff2a;cursor:pointer" alt="Eu Fui"/>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Vídeo com a mensagem -->
+    <div id="video" class="card" style="padding:18px;margin-bottom:18px">
+      <h3 style="margin:0 0 10px">🎬 Mensagem das Aniversariantes</h3>
+      <p class="credit">Dê o play para ver o recado especial de Marcela & Alana 💛</p>
+      <video controls playsinline preload="metadata" style="width:100%;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#000"
+             poster="assets/video/poster.jpg">
+        <source src="assets/clip.mp4" type="video/mp4"/>
+        <source src="assets/video/mensagem.webm" type="video/webm"/>
+        Seu navegador não suporta vídeo HTML5. <a href="assets/video/mensagem.mp4" download>Baixar vídeo</a>.
+      </video>
+    </div>
+
+    <!-- MURAL DE RECADOS -->
+    <div class="card" style="padding:18px;margin-bottom:18px">
+      <h3 style="margin:0 0 10px">📝 Mural de Recados</h3>
+      <p class="credit">Deixe uma mensagem para as aniversariantes. O mural usa armazenamento local do seu aparelho.</p>
+      <form id="recadoForm" style="display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start">
+        <input id="nome" placeholder="Seu nome" class="card" style="padding:12px;border-radius:12px"/>
+        <input id="contato" placeholder="@instagram ou telefone (opcional)" class="card" style="padding:12px;border-radius:12px"/>
+        <textarea id="mensagem" placeholder="Escreva seu recado..." rows="3" class="card" style="padding:12px;border-radius:12px;grid-column:1/-1"></textarea>
+        <button class="btn" type="submit">💚 Publicar</button>
+        <button class="btn alt" type="button" id="exportar">⬇️ Exportar JSON</button>
+      </form>
+      <div id="mural" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:12px"></div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="section">
+    <h2>📸 Galeria — Fotos do Aniversário</h2>
+    <p class="credit">Toque em uma foto para ampliar • Para baixar, abra e clique com o botão direito (ou toque e segure) → "Salvar imagem".</p>
+    <div class="gallery">
+      <div class="tile"><img src="https://picsum.photos/id/1011/900/1200" alt="Foto 1"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1015/900/1200" alt="Foto 2"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1024/900/1200" alt="Foto 3"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1035/900/1200" alt="Foto 4"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1043/900/1200" alt="Foto 5"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1052/900/1200" alt="Foto 6"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1062/900/1200" alt="Foto 7"></div>
+      <div class="tile"><img src="https://picsum.photos/id/1074/900/1200" alt="Foto 8"></div>
+    </div>
+  </section>
+
+  <!-- Playlist -->
+  <section id="playlist" class="section">
+    <h2>🎵 Playlist da Festa — Ouça & Baixe</h2>
+    <p class="credit">Coloque os arquivos .mp3 em <code>assets/audios</code> com os nomes abaixo.</p>
+    <div class="card" style="padding:16px 16px 22px">
+      <audio id="player" preload="metadata"></audio>
+      <div class="audio-wrap" id="tracks"></div>
+      <div style="margin-top:10px;display:flex;gap:10px;align-items:center">
+        <button id="prev" class="btn" style="padding:10px 14px">⏮️ Anterior</button>
+        <button id="next" class="btn alt" style="padding:10px 14px">⏭️ Próxima</button>
+        <button id="shuffle" class="btn" style="padding:10px 14px">🔀 Embaralhar</button>
+        <span id="now" class="credit" style="margin-left:auto">Pronto para tocar</span>
+      </div>
+    </div>
+    <details style="margin-top:14px"><summary><strong>Como baixar tudo de uma vez</strong></summary>
+      <p>Se preferir disponibilizar um .ZIP com todas as músicas, envie o arquivo para a raiz do site e adicione um link como: <a href="/playlist_pagode_delas.zip" download>Baixar pacote .zip</a>.</p>
+    </details>
+  </section>
+
+  <!-- Visualizador -->
+  <section class="section">
+    <h2>🌈 Visualizador de Áudio</h2>
+    <p class="credit">As barras dançam conforme a música toca.</p>
+    <canvas id="viz" height="120" style="width:100%"></canvas>
+  </section>
+
+  <footer class="section" style="display:flex;align-items:center;justify-content:space-between;gap:14px">
+    <div>
+      <strong>Pagode Delas</strong> · Marcela & Alana · 16 anos
+      <div class="credit">Feito com carinho em cartoon · Compartilhe suas fotos com a hashtag <strong>#PagodeDelas16</strong></div>
+    </div>
+    <a class="btn alt" href="#top">⬆️ Voltar ao topo</a>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="visualização da foto">
+    <button class="close" aria-label="Fechar" onclick="toggleLightbox(false)">✕ Fechar</button>
+    <img id="lightboxImg" alt="Foto ampliada"/>
+  </div>
+
+  <!-- ====== JS ====== -->
+  <script>
+  /* Menu suspenso */
+  const sheet = document.getElementById('sheet');
+  document.getElementById('openMenu').addEventListener('click', ()=> toggleSheet(true));
+  function toggleSheet(open){ sheet.classList.toggle('open', !!open); sheet.setAttribute('aria-hidden', open? 'false':'true'); }
+  sheet.addEventListener('click', (e)=>{ if(e.target===sheet) toggleSheet(false); });
+  window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') toggleSheet(false); });
+
+  /* PLAYLIST */
+  const U=(p)=>encodeURI(p);
+  const PLAYLIST=[
+    {title:'Atrasadinha',artist:'Felipe Araújo & Ferrugem',src:U('assets/audios/Felipe Araújo & Ferrugem - Atrasadinha.mp3')},
+    {title:'Sinto Sua Falta / É Natural / Pra Você Acreditar / Pirata e Tesouro',artist:'Ferrugem',src:U('assets/audios/Ferrugem - Sinto sua Falta, É Natural, Pra Você Acreditar e Pirata e Tesouro.mp3')},
+    {title:'Pé do Pecado',artist:'Grupo Menos é Mais & Simone Mendes',src:U('assets/audios/Grupo Menos É Mais, Simone Mendes - Pé do Pecado.mp3')},
+    {title:'Insegurança',artist:'Grupo Pixote',src:U('assets/audios/Grupo Pixote Insegurança.mp3')},
+    {title:'Eu Mereço Ser Feliz (Ao Vivo)',artist:'Mumuzinho',src:U('assets/audios/Mumuzinho - Eu Mereço Ser Feliz (Ao Vivo).mp3')},
+    {title:'Fulminante',artist:'Mumuzinho',src:U('assets/audios/Mumuzinho - Fulminante.mp3')},
+    {title:'Melhor Eu Ir',artist:'Péricles',src:U('assets/audios/PÉRICLES - MELHOR EU IR.mp3')},
+    {title:'Vitamina C',artist:'Suel & Grupo Menos é Mais',src:U('assets/audios/Suel e Grupo Menos é Mais - Vitamina C.mp3')},
+    {title:'Cobertor de Orelha',artist:'Turma do Pagode',src:U('assets/audios/Turma do Pagode - Cobertor de Orelha.mp3')},
+    {title:'Lancinho',artist:'Turma do Pagode',src:U('assets/audios/Turma do Pagode - Lancinho.mp3')}
+  ];
+
+  const lb=document.getElementById('lightbox'); const lbImg=document.getElementById('lightboxImg');
+  function toggleLightbox(v){lb.classList.toggle('open',!!v)}
+  document.querySelectorAll('.tile img').forEach(img=>img.addEventListener('click',()=>{lbImg.src=img.src;toggleLightbox(true)}));
+  lb.addEventListener('click',(e)=>{if(e.target===lb)toggleLightbox(false)});window.addEventListener('keydown',(e)=>{if(e.key==='Escape')toggleLightbox(false)});
+
+  const player=document.getElementById('player'); const wrap=document.getElementById('tracks'); const now=document.getElementById('now');
+  let current=0; let bars=[];
+  player.addEventListener('error',()=>{const file=decodeURI(player.src||'').split('/').pop()||'(arquivo)'; now.textContent='Erro ao carregar: '+file;});
+  function fmtTime(s){if(isNaN(s))return'0:00';const m=Math.floor(s/60),r=Math.floor(s%60).toString().padStart(2,'0');return`${m}:${r}`}
+  function render(){wrap.innerHTML='';bars=[];PLAYLIST.forEach((t,i)=>{const row=document.createElement('div');row.className='track';
+    const btn=document.createElement('button');btn.className='play';btn.textContent=(i===current&&!player.paused)?'⏸':'▶';
+    btn.onclick=()=>{(i===current)?(player.paused?player.play().catch(()=>{}):player.pause()):load(i,true)};
+    const info=document.createElement('div');info.innerHTML=`<strong>${t.title}</strong><div class="credit">${t.artist}</div>`;
+    const bar=document.createElement('div');bar.className='bar';const fill=document.createElement('div');fill.className='fill';bar.appendChild(fill);
+    const time=document.createElement('div');time.className='time';time.textContent='0:00 / 0:00';
+    const dl=document.createElement('a');dl.className='btn alt';dl.style.padding='8px 12px';dl.textContent='⬇️ Baixar';dl.href=t.src;dl.download='';
+    row.append(btn,info,time,dl);row.appendChild(bar);row.style.gridTemplateColumns='auto 1fr auto auto';wrap.appendChild(row);bars.push({time,fill});
+    bar.addEventListener('click',(e)=>{const rect=bar.getBoundingClientRect();const pct=(e.clientX-rect.left)/rect.width;player.currentTime=pct*(player.duration||0);});});}
+  function load(i,autostart=false){current=i;player.src=PLAYLIST[i].src;player.load();now.textContent=`Tocando: ${PLAYLIST[i].title} — ${PLAYLIST[i].artist}`;render();if(autostart)player.play().catch(()=>{});}
+  player.addEventListener('play',render);player.addEventListener('pause',render);
+  player.addEventListener('timeupdate',()=>{const b=bars[current];if(!b)return;const d=player.duration||0;b.time.textContent=`${fmtTime(player.currentTime)} / ${fmtTime(d)}`;b.fill.style.width=`${d?(player.currentTime/d*100):0}%`;});
+  player.addEventListener('ended',()=>load((current+1)%PLAYLIST.length,true));
+  document.getElementById('prev').onclick=()=>load((current-1+PLAYLIST.length)%PLAYLIST.length,true);
+  document.getElementById('next').onclick=()=>load((current+1)%PLAYLIST.length,true);
+  document.getElementById('shuffle').onclick=()=>{for(let i=PLAYLIST.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[PLAYLIST[i],PLAYLIST[j]]=[PLAYLIST[j],PLAYLIST[i]];}load(0,true);};
+  render();load(0,false);
+
+  /* ===== StickerCam com troca de câmera e compartilhamento ===== */
+  const startBtn = document.getElementById('startCam');
+  const switchBtn= document.getElementById('switchCam');
+  const snapBtn  = document.getElementById('snap');
+  const shareBtn = document.getElementById('shareBtn');
+
+  const cam = document.getElementById('cam');
+  const overlay = document.getElementById('overlay');
+  const octx = overlay.getContext('2d');
+  const scl = document.getElementById('scl');
+  const rot = document.getElementById('rot');
+  const sclVal = document.getElementById('sclVal');
+  const rotVal = document.getElementById('rotVal');
+  const flipBtn = document.getElementById('flip');
+  const resetSt = document.getElementById('resetSt');
+  const frameCv = document.getElementById('frame');
+  const fctx = frameCv.getContext('2d');
+
+  let sticker = null;
+  const st = { x:0.5, y:0.75, size:0.35, angle:0, flip:1, dragging:false, dx:0, dy:0, lastDist:0, touching:false };
+
+  let currentFacing = 'environment'; // 'user' ↔ 'environment'
+  let stream = null;
+  let lastCaptureBlob = null;
+
+  function resizeOverlay(){
+    const r = cam.getBoundingClientRect();
+    overlay.width=r.width; overlay.height=r.height;
+    overlay.style.width=r.width+'px'; overlay.style.height=r.height+'px';
+    drawOverlay();
+  }
+  const ro = new ResizeObserver(resizeOverlay); ro.observe(cam);
+
+  async function openCam(facing = currentFacing){
+    try{
+      if (stream) stream.getTracks().forEach(t=>t.stop());
+      const constraints = {
+        video:{ facingMode:{ ideal:facing }, width:{ ideal:1280 }, height:{ ideal:720 }, frameRate:{ ideal:30, max:60 } },
+        audio:false
+      };
+      stream = await navigator.mediaDevices.getUserMedia(constraints);
+      cam.srcObject = stream;
+      currentFacing = facing;
+      cam.style.transform = (currentFacing === 'user') ? 'scaleX(-1)' : 'none'; // espelha preview frontal
+      await cam.play().catch(()=>{});
+      setTimeout(resizeOverlay, 200);
+    }catch(e){
+      alert('Não foi possível abrir a câmera. Dê permissão no navegador.');
+      console.error(e);
+    }
+  }
+  startBtn?.addEventListener('click', ()=> openCam(currentFacing));
+  switchBtn?.addEventListener('click', async ()=>{ currentFacing = (currentFacing === 'environment') ? 'user' : 'environment'; await openCam(currentFacing); });
+
+  document.querySelectorAll('.selSticker').forEach(img=>{
+    img.addEventListener('click',()=>{ sticker = new Image(); sticker.onload = drawOverlay; sticker.src = img.src; st.size=0.35; st.angle=0; st.flip=1; });
+  });
+
+  function updateVals(){ sclVal.textContent = Math.round(+scl.value); rotVal.textContent = `${rot.value}°`; }
+  scl.addEventListener('input',()=>{ st.size = scl.value/260 + 0.1; updateVals(); drawOverlay(); });
+  rot.addEventListener('input',()=>{ st.angle = (+rot.value) * Math.PI/180; updateVals(); drawOverlay(); });
+  flipBtn.addEventListener('click',()=>{ st.flip*=-1; drawOverlay(); });
+  resetSt.addEventListener('click',()=>{ st.x=0.5; st.y=0.75; st.size=0.35; st.angle=0; st.flip=1; rot.value=0; scl.value=110; updateVals(); drawOverlay(); });
+  updateVals();
+
+  // ARRASTAR (mouse/dedo via PointerEvents)
+  overlay.addEventListener('pointerdown', (e)=>{
+    overlay.setPointerCapture(e.pointerId);
+    st.dragging=true; overlay.classList.add('dragging');
+    const r=overlay.getBoundingClientRect();
+    st.dx=(e.clientX-r.left)/r.width - st.x;
+    st.dy=(e.clientY-r.top)/r.height - st.y;
+  });
+  overlay.addEventListener('pointermove', (e)=>{
+    if(!st.dragging) return;
+    const r=overlay.getBoundingClientRect();
+    st.x=(e.clientX-r.left)/r.width - st.dx;
+    st.y=(e.clientY-r.top)/r.height - st.dy;
+    drawOverlay();
+  });
+  overlay.addEventListener('pointerup', ()=>{
+    st.dragging=false; overlay.classList.remove('dragging');
+  });
+
+  // PINÇA (zoom + reposiciona)
+  overlay.addEventListener('touchstart', (e)=>{
+    if(e.touches.length===2){
+      st.touching=true;
+      st.lastDist = Math.hypot(
+        e.touches[0].clientX - e.touches[1].clientX,
+        e.touches[0].clientY - e.touches[1].clientY
+      );
+    }
+  }, {passive:true});
+  overlay.addEventListener('touchmove', (e)=>{
+    if(!st.touching) return;
+    const d = Math.hypot(
+      e.touches[0].clientX - e.touches[1].clientX,
+      e.touches[0].clientY - e.touches[1].clientY
+    );
+    const r=overlay.getBoundingClientRect();
+    const cx=((e.touches[0].clientX+e.touches[1].clientX)/2 - r.left)/r.width;
+    const cy=((e.touches[0].clientY+e.touches[1].clientY)/2 - r.top)/r.height;
+    st.x=cx; st.y=cy;
+    st.size *= (d/st.lastDist);
+    st.size = Math.max(0.08, Math.min(1.2, st.size));
+    st.lastDist=d;
+    drawOverlay();
+  }, {passive:true});
+  overlay.addEventListener('touchend', ()=>{ st.touching=false; });
+
+  // Scroll-wheel zoom (desktop)
+  overlay.addEventListener('wheel', (e)=>{
+    e.preventDefault();
+    st.size *= (e.deltaY>0? 0.95:1.05);
+    st.size=Math.max(0.08, Math.min(1.2, st.size));
+    drawOverlay();
+  }, {passive:false});
+
+  function drawOverlay(){
+    const w=overlay.width, h=overlay.height;
+    octx.clearRect(0,0,w,h);
+    if(!sticker) return;
+    const sz = Math.min(w,h) * st.size; const x = st.x*w, y = st.y*h;
+    octx.save(); octx.translate(x,y); octx.rotate(st.angle); octx.scale(st.flip,1);
+    octx.drawImage(sticker, -sz/2, -sz/2, sz, sz);
+    octx.restore();
+  }
+
+  // CAPTURAR + DOWNLOAD + compartilhar
+  snapBtn.addEventListener('click', async ()=>{
+    if(!cam.videoWidth) return;
+
+    frameCv.width  = cam.videoWidth;
+    frameCv.height = cam.videoHeight;
+
+    if (currentFacing === 'user') { // desespelha na saída
+      fctx.save(); fctx.translate(frameCv.width, 0); fctx.scale(-1, 1);
+      fctx.drawImage(cam,0,0,frameCv.width,frameCv.height);
+      fctx.restore();
+    } else {
+      fctx.drawImage(cam,0,0,frameCv.width,frameCv.height);
+    }
+
+    if(sticker){
+      const drawSz = Math.min(frameCv.width, frameCv.height) * st.size;
+      const x = st.x * frameCv.width; const y = st.y * frameCv.height;
+      fctx.save(); fctx.translate(x,y); fctx.rotate(st.angle); fctx.scale(st.flip,1);
+      fctx.drawImage(sticker, -drawSz/2, -drawSz/2, drawSz, drawSz);
+      fctx.restore();
+    }
+
+    lastCaptureBlob = await new Promise(res => frameCv.toBlob(res, 'image/png', 1));
+    shareBtn.disabled = !lastCaptureBlob;
+
+    const url = URL.createObjectURL(lastCaptureBlob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'PagodeDelas_Sticker.png'; a.click();
+    setTimeout(()=> URL.revokeObjectURL(url), 1500);
+  });
+
+  // Compartilhamento nativo
+  shareBtn.addEventListener('click', async ()=>{
+    if(!lastCaptureBlob) return;
+    const file = new File([lastCaptureBlob], 'PagodeDelas_Sticker.png', { type:'image/png' });
+
+    if (navigator.canShare && navigator.canShare({ files:[file] })) {
+      try{ await navigator.share({ title:'Pagode Delas 🎶', text:'Minha foto com sticker!', files:[file] }); }catch(e){}
+    } else {
+      const url = URL.createObjectURL(lastCaptureBlob);
+      window.open(url, '_blank');
+      setTimeout(()=> URL.revokeObjectURL(url), 30000);
+      alert('Seu navegador não suporta compartilhamento direto. Abrimos a imagem para você postar.');
+    }
+  });
+
+  /* ===== MURAL ===== */
+  const key='mural_pagode_delas_v1'; const form=document.getElementById('recadoForm'); const mural=document.getElementById('mural');
+  function getRecados(){try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}}
+  function setRecados(v){localStorage.setItem(key,JSON.stringify(v))}
+  function shortDate(ts){const d=new Date(ts);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}
+  function burstAt(x,y){const fx=document.createElement('div');fx.className='fx';document.body.appendChild(fx);const E=['💚','🎵','✨','🎉','🥁','🎶','🧡'];for(let i=0;i<16;i++){const el=document.createElement('i');el.textContent=E[Math.floor(Math.random()*E.length)];el.style.left=x+'px';el.style.top=y+'px';const sp=90;el.style.setProperty('--dx',(Math.random()*sp-sp/2)+'px');el.style.setProperty('--dy',(-80-Math.random()*80)+'px');el.style.fontSize=(16+Math.random()*12)+'px';fx.appendChild(el);setTimeout(()=>el.remove(),900)}setTimeout(()=>fx.remove(),950)}
+  function renderMural(){const list=getRecados();if(!mural)return;mural.innerHTML='';list.forEach((r,idx)=>{const tilt=(Math.random()*5-2.5).toFixed(2);const badges=['🥁','🎤','🎶','💿','🎧','💚','⭐'];const badge=badges[idx%badges.length];const c=document.createElement('div');c.className='note';c.style.setProperty('--tilt',`${tilt}deg`);c.innerHTML=`<div class="head"><div class="badge">${badge}</div><div><div class="name">${(r.nome||'Anônimo')}</div><div class="meta">${r.contato? r.contato+' • ':''}${shortDate(r.ts||Date.now())}</div></div></div><div>${r.msg}</div>`;mural.appendChild(c);});}
+  form?.addEventListener('submit',e=>{e.preventDefault();const rec={nome:nome.value.trim(),contato:contato.value.trim(),msg:mensagem.value.trim(),ts:Date.now()};if(!rec.msg){mensagem.focus();return}const arr=getRecados();arr.unshift(rec);setRecados(arr);form.reset();renderMural();const btn=e.submitter||document.querySelector('#recadoForm button[type=submit]');if(btn){const r=btn.getBoundingClientRect();burstAt(r.left+r.width/2,r.top+window.scrollY)}})
+  document.getElementById('exportar')?.addEventListener('click',()=>{const blob=new Blob([JSON.stringify(getRecados(),null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='mural_pagode_delas.json';a.click();});renderMural();
+
+  /* Visualizador */
+  const viz=document.getElementById('viz'); const vctx=viz?.getContext('2d');
+  function roundRect(ctx,x,y,w,h,r){const rr=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+rr,y);ctx.arcTo(x+w,y,x+w,y+h,rr);ctx.arcTo(x+w,y+h,x,y+h,rr);ctx.arcTo(x,y+h,x,y,rr);ctx.arcTo(x,y,x+w,y,rr);ctx.closePath()}
+  let AC; window.analyser=null; let audioReady=false;
+  function setupAudioGraph(){if(audioReady)return;AC=new (window.AudioContext||window.webkitAudioContext)();const src=AC.createMediaElementSource(player);window.analyser=AC.createAnalyser();analyser.fftSize=256;analyser.smoothingTimeConstant=.7;src.connect(analyser);analyser.connect(AC.destination);audioReady=true}
+  function paintBackground(){const bg=vctx.createLinearGradient(0,0,viz.width,0);bg.addColorStop(0,'#0f1618');bg.addColorStop(1,'#121a1d');vctx.fillStyle=bg;vctx.fillRect(0,0,viz.width,viz.height)}
+  function draw(){requestAnimationFrame(draw);if(!vctx)return;if(viz.width!==viz.clientWidth){viz.width=viz.clientWidth}paintBackground();if(!window.analyser)return;const data=new Uint8Array(analyser.frequencyBinCount);analyser.getByteFrequencyData(data);const n=data.length,gap=2,w=(viz.width/n),basePad=6,hMax=viz.height-basePad*2;for(let i=0;i<n;i++){const v=data[i]/255;const barH=Math.max(4,v*hMax);const x=i*w+gap*0.5;const y=viz.height-basePad-barH;const hue=200-(i/n)*160;const light=45+v*30;vctx.fillStyle=`hsl(${hue} 85% ${light}%)`;vctx.shadowColor=`hsl(${hue} 90% 55% / .55)`;vctx.shadowBlur=10*v;roundRect(vctx,x,y,Math.max(1,w-gap),barH,4);vctx.fill()}vctx.shadowBlur=0}
+  if(vctx){viz.width=viz.clientWidth;window.addEventListener('resize',()=>{viz.width=viz.clientWidth});draw()}
+  player.addEventListener('play',async()=>{setupAudioGraph();try{if(AC&&AC.state==='suspended')await AC.resume()}catch{}});
+
+  /* Fundo animado */
+  (function(){
+    const c=document.getElementById('bgfx');const ctx=c.getContext('2d');let w=0,h=0,t=0;const DPR=Math.min(2,window.devicePixelRatio||1);
+    const blobs=[{h:168,s:60,l:42,r:260,x:0.3,y:0.5,vx:0.07,vy:0.02},{h:36,s:86,l:54,r:300,x:0.7,y:0.55,vx:-0.05,vy:0.01},{h:48,s:80,l:60,r:220,x:0.5,y:0.35,vx:0.02,vy:-0.03}];
+    function resize(){w=window.innerWidth;h=window.innerHeight;c.width=w*DPR;c.height=h*DPR;c.style.width=w+'px';c.style.height=h+'px';ctx.setTransform(DPR,0,0,DPR,0,0)}resize();window.addEventListener('resize',resize);
+    function radial(x,y,r,hsla){const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`hsla(${hsla.h},${hsla.s}%,${hsla.l}%,.85)`);g.addColorStop(0.5,`hsla(${hsla.h},${hsla.s}%,${hsla.l-10}%,.25)`);g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill()}
+    const pts=Array.from({length:80},()=>({a:Math.random()*Math.PI*2,r:60+Math.random()*240,s:0.2+Math.random()*0.8}));
+    function loop(){t+=0.016;ctx.clearRect(0,0,w,h);const grad=ctx.createLinearGradient(0,0,w,h);grad.addColorStop(0,'#071012');grad.addColorStop(1,'#0b0f10');ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);
+      ctx.globalCompositeOperation='lighter';let boost=0.6;try{if(window.analyser){const arr=new Uint8Array(analyser.frequencyBinCount);analyser.getByteFrequencyData(arr);const avg=arr.reduce((a,b)=>a+b,0)/arr.length;boost=0.45+Math.min(1.2,avg/255)}}catch{}
+      blobs.forEach(b=>{b.x+=b.vx*0.002;b.y+=b.vy*0.002;if(b.x<0||b.x>1)b.vx*=-1;if(b.y<0||b.y>1)b.vy*=-1;const x=b.x*w+Math.sin(t*b.vx*3)*40;const y=b.y*h+Math.cos(t*b.vy*4)*30;radial(x,y,b.r*boost,b)});
+      ctx.globalCompositeOperation='overlay';ctx.lineWidth=2;ctx.strokeStyle='rgba(255,255,255,.06)';const rows=6;for(let i=0;i<rows;i++){ctx.beginPath();for(let x=0;x<=w;x+=16){const y=h*(0.2+i*0.12)+Math.sin((x*0.008)+t*2+i)*12*boost;if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}ctx.stroke()}
+      ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,255,255,.08)';pts.forEach((p,i)=>{p.a+=0.003+p.s*0.001;const x=w/2+Math.cos(p.a+i*0.12)*p.r;const y=h/2+Math.sin(p.a+i*0.08)*p.r*0.6;ctx.beginPath();ctx.arc(x,y,1.5+Math.sin(t+i)*1.2,0,Math.PI*2);ctx.fill()});
+      ctx.globalCompositeOperation='source-over';requestAnimationFrame(loop)}
+    loop();
+  })();
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
